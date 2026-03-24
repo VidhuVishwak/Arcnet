@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "209446015098",
+    "project_id": "arcnet-emergenc",
+    "storage_bucket": "arcnet-emergenc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:209446015098:android:c0816fcfe5c1a1a8062bc3",
+        "android_client_info": {
+          "package_name": "com.example.blemeshemergency"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoeWoqZoFyeDpOVutjTbHUzaXg_M9ufI8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
